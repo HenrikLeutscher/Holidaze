@@ -1,4 +1,4 @@
-# PE2-Holidaze-HenrikLeutscher
+# Holidaze
 
 <img width="1920" height="1080" alt="Holidaze" src="https://github.com/user-attachments/assets/dfa0aafc-d4f2-4fde-bb5c-551579d27264" />
 
